@@ -810,6 +810,6 @@ foreach ($locale in $locales) {
 }
 
 Copy-Item -LiteralPath (Join-Path $WebsiteRoot "styles.css") -Destination (Join-Path $Root "styles.css") -Force
-Write-Utf8NoBom -Path (Join-Path $Root "script.js") -Content ""
+Copy-Item -LiteralPath (Join-Path $WebsiteRoot "script.js") -Destination (Join-Path $Root "script.js") -Force
 
 Write-Host "Generated localized EvaLauncher website for $($locales.Count) locale(s)."
