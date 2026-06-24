@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "title": "EvaLauncher | 官方网站",
+    "description": "EvaLauncher 官方网站架构、文档与更新记录。"
+  },
+  "brand": {
+    "tagline": "Android Launcher"
+  },
+  "nav": {
+    "label": "主导航",
+    "home": "首页",
+    "docs": "文档",
+    "blog": "博客",
+    "discussion": "讨论",
+    "feedback": "反馈",
+    "github": "GitHub",
+    "privacy": "隐私"
+  },
+  "home": {
+    "heroEyebrow": "官方网站",
+    "heroTitle": "EvaLauncher",
+    "heroTagline": "EvaLauncher 官网的干净入口",
+    "heroLead": "当前官网已经整理为可维护的静态网站：本地化文案、可复用模板、生成式文档页面，以及轻量博客流水线。",
+    "highlightsLabel": "网站重点",
+    "heroHighlights": ["静态生成", "多语言页面", "文档与博客结构"],
+    "structurePanelLabel": "网站结构",
+    "structurePanelKicker": "架构",
+    "structurePanelTitle": "源文件生成可发布页面",
+    "structureSteps": [
+      {
+        "label": "Manifest",
+        "description": "登记语言、canonical URL、文档和资源。"
+      },
+      {
+        "label": "Templates",
+        "description": "复用首页、文档和博客页面的 HTML 结构。"
+      },
+      {
+        "label": "Output",
+        "description": "将静态页面写入根目录和 website 目录。"
+      }
+    ],
+    "structurePanelNote": "等产品设计确认后，可以通过 locale JSON 和模板继续扩展产品展示区。",
+    "actionsLabel": "站点入口",
+    "primaryAction": "阅读文档",
+    "secondaryAction": "查看博客",
+    "docsEyebrow": "文档",
+    "docsTitle": "架构优先的文档",
+    "docCards": [
+      {
+        "id": "readme",
+        "title": "文档首页",
+        "description": "官网阅读顺序和维护规则。"
+      },
+      {
+        "id": "site-architecture",
+        "title": "官网架构",
+        "description": "模板、语言 JSON、manifest 数据和生成产物如何协作。"
+      },
+      {
+        "id": "privacy-and-permissions",
+        "title": "隐私与权限",
+        "description": "隐私政策内容的维护位置，以及官网如何链接到正式政策。"
+      }
+    ],
+    "statusEyebrow": "状态",
+    "statusTitle": "当前站点状态",
+    "statusItems": [
+      {
+        "title": "产品展示面保持空白",
+        "body": "在产品视觉重新设计前，公开首页保持克制。"
+      },
+      {
+        "title": "可复用内容模型",
+        "body": "后续首页区块可以通过扩展语言数据和模板加入。"
+      },
+      {
+        "title": "静态托管就绪",
+        "body": "生成后的 HTML、CSS、文档、博客和资源不依赖运行时服务。"
+      }
+    ],
+    "discussionEyebrow": "讨论",
+    "discussionTitle": "讨论 EvaLauncher",
+    "discussionBody": "产品问题、官网结构反馈、版本记录和实现想法都可以放到 GitHub Discussions 中集中讨论。",
+    "discussionPanelTitle": "公开讨论入口",
+    "discussionPanelBody": "将公开问题和设计反馈放在一个可搜索的位置，避免分散在私聊和临时记录里。",
+    "discussionAction": "打开 Discussions",
+    "feedbackEyebrow": "反馈",
+    "feedbackTitle": "反馈与建议",
+    "feedbackBody": "可以通过邮件反馈官网、文档、产品或隐私政策相关建议。表单只会打开本地邮件客户端，本站不会存储数据。",
+    "feedbackContactLabel": "联系邮箱",
+    "feedbackCategoryLabel": "反馈类型",
+    "feedbackCategoryOptions": ["产品建议", "网站问题", "文档建议", "隐私问题", "其他"],
+    "feedbackContactField": "联系方式",
+    "feedbackContactPlaceholder": "邮箱或其他联系方式（可选）",
+    "feedbackSubjectLabel": "主题",
+    "feedbackSubjectPlaceholder": "例如：增加版本记录页面",
+    "feedbackMessageLabel": "内容",
+    "feedbackMessagePlaceholder": "描述建议、问题或缺失内容。",
+    "feedbackSubmit": "发送反馈邮件",
+    "feedbackNote": "提交后会打开本地邮件客户端。",
+    "githubEyebrow": "GitHub",
+    "githubTitle": "项目链接",
+    "githubBody": "官网源码、问题追踪和公开讨论都在 GitHub 上维护。",
+    "githubCards": [
+      {
+        "title": "代码仓库",
+        "body": "打开 EvaLauncher.com 官网源码仓库。",
+        "action": "打开仓库",
+        "url": "https://github.com/Yetmos/EvaLauncher.com"
+      },
+      {
+        "title": "Issues",
+        "body": "反馈网站问题或跟踪公开修复。",
+        "action": "打开 Issues",
+        "url": "https://github.com/Yetmos/EvaLauncher.com/issues"
+      },
+      {
+        "title": "Discussions",
+        "body": "提出问题，或留下更长的设计反馈。",
+        "action": "打开讨论",
+        "url": "https://github.com/Yetmos/EvaLauncher.com/discussions"
+      }
+    ]
+  },
+  "docsIndex": {
+    "metaTitle": "EvaLauncher 文档",
+    "metaDescription": "EvaLauncher 官网架构和政策说明的文档入口。",
+    "heroEyebrow": "文档",
+    "heroTitle": "EvaLauncher 文档",
+    "heroLead": "先从官网架构和源文件结构开始，后续可以通过 manifest 持续扩展文档。",
+    "actionsLabel": "文档操作",
+    "primaryAction": "官网架构",
+    "secondaryAction": "文档首页",
+    "languagePanelLabel": "可用语言",
+    "languagePanelKicker": "语言",
+    "languagePanelTitle": "选择文档语言",
+    "fallbackNote": "缺失的本地化页面应回退到英文 canonical source，并在 manifest 中标记状态。",
+    "documentsEyebrow": "文档",
+    "documentsTitle": "已登记文档",
+    "documents": [
+      {
+        "id": "readme",
+        "title": "文档首页",
+        "description": "网站结构、生成产物和维护约定。"
+      },
+      {
+        "id": "site-architecture",
+        "title": "官网架构",
+        "description": "静态生成模型、源文件层、输出路径和校验规则。"
+      },
+      {
+        "id": "privacy-and-permissions",
+        "title": "隐私与权限",
+        "description": "说明官网文案与正式隐私政策内容的边界。"
+      }
+    ]
+  },
+  "blog": {
+    "metaTitle": "EvaLauncher 博客",
+    "metaDescription": "EvaLauncher 网站说明、版本记录和架构更新。",
+    "heroEyebrow": "博客",
+    "heroTitle": "EvaLauncher 博客",
+    "heroLead": "网站说明、版本记录和架构更新。",
+    "categoriesTitle": "分类",
+    "allPostsTitle": "全部文章",
+    "categoryLabel": "分类：",
+    "dateLabel": "发布：",
+    "readMore": "阅读全文",
+    "backToBlog": "返回博客",
+    "emptyState": "暂无文章。"
+  },
+  "footer": {
+    "author": "作者：",
+    "github": "GitHub",
+    "privacy": "隐私政策"
+  },
+  "privacyUrl": "https://sites.google.com/view/evalauncher-privacy-policy/",
+  "repositoryUrl": "https://github.com/Yetmos/EvaLauncher.com",
+  "discussionUrl": "https://github.com/Yetmos/EvaLauncher.com/discussions",
+  "feedbackEmail": "iyetmos@gmail.com"
+}

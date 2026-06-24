@@ -1,0 +1,89 @@
+{
+  "siteUrl": "https://www.evalauncher.com",
+  "defaultLocale": "en",
+  "locales": [
+    {
+      "code": "en",
+      "label": "English",
+      "nativeLabel": "English",
+      "dir": "ltr",
+      "tier": "P0",
+      "isDefault": true,
+      "enabled": true,
+      "coverage": "canonical"
+    },
+    {
+      "code": "zh-CN",
+      "label": "Simplified Chinese",
+      "nativeLabel": "简体中文",
+      "dir": "ltr",
+      "tier": "P1",
+      "isDefault": false,
+      "enabled": true,
+      "coverage": "current"
+    }
+  ],
+  "assets": [
+    {
+      "id": "brand-logo",
+      "title": "EvaLauncher logo",
+      "source": "assets/logo.png",
+      "translations": {
+        "zh-CN": "assets/logo.png"
+      },
+      "status": {
+        "zh-CN": "current"
+      }
+    },
+    {
+      "id": "favicon",
+      "title": "EvaLauncher favicon",
+      "source": "assets/favicon-eva.svg",
+      "translations": {
+        "zh-CN": "assets/favicon-eva.svg"
+      },
+      "status": {
+        "zh-CN": "current"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "readme",
+      "title": "Documentation Home",
+      "source": "docs/en/README.md",
+      "translations": {
+        "zh-CN": "docs/zh-CN/README.md"
+      },
+      "status": {
+        "zh-CN": "current"
+      }
+    },
+    {
+      "id": "site-architecture",
+      "title": "Official Website Architecture",
+      "source": "docs/en/site-architecture.md",
+      "translations": {
+        "zh-CN": "docs/zh-CN/site-architecture.md"
+      },
+      "status": {
+        "zh-CN": "current"
+      }
+    },
+    {
+      "id": "privacy-and-permissions",
+      "title": "Privacy and Permissions",
+      "source": "docs/en/privacy-and-permissions.md",
+      "translations": {
+        "zh-CN": "docs/zh-CN/privacy-and-permissions.md"
+      },
+      "status": {
+        "zh-CN": "current"
+      }
+    }
+  ],
+  "fallbacks": {
+    "zh-HK": "zh-CN",
+    "zh-SG": "zh-CN"
+  }
+}

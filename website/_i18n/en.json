@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "title": "EvaLauncher | Official Website",
+    "description": "EvaLauncher official website architecture, documentation, and release notes."
+  },
+  "brand": {
+    "tagline": "Android Launcher"
+  },
+  "nav": {
+    "label": "Primary navigation",
+    "home": "Home",
+    "docs": "Docs",
+    "blog": "Blog",
+    "discussion": "Discussion",
+    "feedback": "Feedback",
+    "github": "GitHub",
+    "privacy": "Privacy"
+  },
+  "home": {
+    "heroEyebrow": "Official website",
+    "heroTitle": "EvaLauncher",
+    "heroTagline": "A clean home for the EvaLauncher site",
+    "heroLead": "The site is now organized as a maintainable static website: localized copy, reusable templates, generated documentation pages, and a small blog pipeline.",
+    "highlightsLabel": "Website highlights",
+    "heroHighlights": ["Static generation", "Localized pages", "Docs and blog structure"],
+    "structurePanelLabel": "Website structure",
+    "structurePanelKicker": "Architecture",
+    "structurePanelTitle": "Source files generate publishable pages",
+    "structureSteps": [
+      {
+        "label": "Manifest",
+        "description": "Registers locales, canonical URLs, docs, and assets."
+      },
+      {
+        "label": "Templates",
+        "description": "Keeps HTML structure reusable across home, docs, and blog pages."
+      },
+      {
+        "label": "Output",
+        "description": "Writes static pages to the root and website directories."
+      }
+    ],
+    "structurePanelNote": "Product-facing sections can be added through locale JSON and templates when the design is ready.",
+    "actionsLabel": "Site entrances",
+    "primaryAction": "Read the docs",
+    "secondaryAction": "Open the blog",
+    "docsEyebrow": "Docs",
+    "docsTitle": "Architecture-first documentation",
+    "docCards": [
+      {
+        "id": "readme",
+        "title": "Documentation Home",
+        "description": "Reading order and maintenance rules for the official website."
+      },
+      {
+        "id": "site-architecture",
+        "title": "Website Architecture",
+        "description": "How templates, locale JSON, manifest data, and generated output fit together."
+      },
+      {
+        "id": "privacy-and-permissions",
+        "title": "Privacy and Permissions",
+        "description": "Where privacy policy content lives and how the website links to it."
+      }
+    ],
+    "statusEyebrow": "Status",
+    "statusTitle": "Current site state",
+    "statusItems": [
+      {
+        "title": "Blank product surface",
+        "body": "The public home page stays restrained while the product design is being reset."
+      },
+      {
+        "title": "Reusable content model",
+        "body": "Future homepage sections can be added by extending locale data and templates."
+      },
+      {
+        "title": "Static hosting ready",
+        "body": "Generated HTML, CSS, docs, blog pages, and assets can be hosted without runtime services."
+      }
+    ],
+    "discussionEyebrow": "Discussion",
+    "discussionTitle": "Discuss EvaLauncher",
+    "discussionBody": "Use GitHub Discussions for product questions, website structure feedback, release notes, and implementation ideas.",
+    "discussionPanelTitle": "Shared discussion thread",
+    "discussionPanelBody": "Keep public questions and design notes in one searchable place instead of scattering them across private messages.",
+    "discussionAction": "Open Discussions",
+    "feedbackEyebrow": "Feedback",
+    "feedbackTitle": "Feedback and suggestions",
+    "feedbackBody": "Send website, documentation, product, or privacy-policy feedback by email. The form opens your local mail client and does not store data on this site.",
+    "feedbackContactLabel": "Contact email",
+    "feedbackCategoryLabel": "Feedback type",
+    "feedbackCategoryOptions": ["Product suggestion", "Website issue", "Documentation suggestion", "Privacy question", "Other"],
+    "feedbackContactField": "Contact",
+    "feedbackContactPlaceholder": "Email or another contact method (optional)",
+    "feedbackSubjectLabel": "Subject",
+    "feedbackSubjectPlaceholder": "For example: add a release notes page",
+    "feedbackMessageLabel": "Message",
+    "feedbackMessagePlaceholder": "Describe the suggestion, problem, or missing content.",
+    "feedbackSubmit": "Send feedback email",
+    "feedbackNote": "Submitting opens your local email client.",
+    "githubEyebrow": "GitHub",
+    "githubTitle": "Project links",
+    "githubBody": "The website source, issue tracking, and public discussions live on GitHub.",
+    "githubCards": [
+      {
+        "title": "Repository",
+        "body": "Open the EvaLauncher.com source repository.",
+        "action": "Open repo",
+        "url": "https://github.com/Yetmos/EvaLauncher.com"
+      },
+      {
+        "title": "Issues",
+        "body": "Report website problems or track public fixes.",
+        "action": "Open issues",
+        "url": "https://github.com/Yetmos/EvaLauncher.com/issues"
+      },
+      {
+        "title": "Discussions",
+        "body": "Ask questions and leave longer design feedback.",
+        "action": "Open discussions",
+        "url": "https://github.com/Yetmos/EvaLauncher.com/discussions"
+      }
+    ]
+  },
+  "docsIndex": {
+    "metaTitle": "EvaLauncher Documentation",
+    "metaDescription": "EvaLauncher documentation entry for the official website architecture and policy notes.",
+    "heroEyebrow": "Documentation",
+    "heroTitle": "EvaLauncher Documentation",
+    "heroLead": "Start with the website architecture and source structure, then use the manifest to expand documentation over time.",
+    "actionsLabel": "Documentation actions",
+    "primaryAction": "Website architecture",
+    "secondaryAction": "Documentation home",
+    "languagePanelLabel": "Available languages",
+    "languagePanelKicker": "Languages",
+    "languagePanelTitle": "Choose a documentation language",
+    "fallbackNote": "Missing localized pages should fall back to the English canonical source and be marked in the manifest.",
+    "documentsEyebrow": "Documents",
+    "documentsTitle": "Registered documents",
+    "documents": [
+      {
+        "id": "readme",
+        "title": "Documentation Home",
+        "description": "Website structure, generated output, and maintenance conventions."
+      },
+      {
+        "id": "site-architecture",
+        "title": "Official Website Architecture",
+        "description": "Static generation model, source layers, output paths, and validation rules."
+      },
+      {
+        "id": "privacy-and-permissions",
+        "title": "Privacy and Permissions",
+        "description": "Notes for keeping website copy separate from formal privacy policy content."
+      }
+    ]
+  },
+  "blog": {
+    "metaTitle": "EvaLauncher Blog",
+    "metaDescription": "EvaLauncher site notes, release notes, and architecture updates.",
+    "heroEyebrow": "Blog",
+    "heroTitle": "EvaLauncher Blog",
+    "heroLead": "Site notes, release notes, and architecture updates.",
+    "categoriesTitle": "Categories",
+    "allPostsTitle": "All posts",
+    "categoryLabel": "Category:",
+    "dateLabel": "Published:",
+    "readMore": "Read more",
+    "backToBlog": "Back to blog",
+    "emptyState": "No posts yet."
+  },
+  "footer": {
+    "author": "Author:",
+    "github": "GitHub",
+    "privacy": "Privacy policy"
+  },
+  "privacyUrl": "https://sites.google.com/view/evalauncher-privacy-policy/",
+  "repositoryUrl": "https://github.com/Yetmos/EvaLauncher.com",
+  "discussionUrl": "https://github.com/Yetmos/EvaLauncher.com/discussions",
+  "feedbackEmail": "iyetmos@gmail.com"
+}

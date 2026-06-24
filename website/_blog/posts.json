@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "id": "site",
+      "labels": {
+        "en": "Site",
+        "zh-CN": "站点"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": "website-architecture-reset",
+      "locale": "en",
+      "slug": "website-architecture-reset",
+      "title": "Website Architecture Reset",
+      "description": "EvaLauncher.com now uses a generated static site architecture inspired by Eva-CLI.",
+      "date": "2026-06-24",
+      "category": "site",
+      "contentPath": "website/_blog/content/en/website-architecture-reset.html"
+    },
+    {
+      "id": "website-architecture-reset",
+      "locale": "zh-CN",
+      "slug": "website-architecture-reset",
+      "title": "官网架构重置",
+      "description": "EvaLauncher.com 现在采用参考 Eva-CLI 的静态生成官网架构。",
+      "date": "2026-06-24",
+      "category": "site",
+      "contentPath": "website/_blog/content/zh-CN/website-architecture-reset.html"
+    }
+  ]
+}

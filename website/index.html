@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EvaLauncher | Official Website</title>
+    <meta name="description" content="EvaLauncher official website architecture, documentation, and release notes.">
+    <meta name="author" content="Yetmos">
+    <meta property="og:title" content="EvaLauncher | Official Website">
+    <meta property="og:description" content="EvaLauncher official website architecture, documentation, and release notes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.evalauncher.com/">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.evalauncher.com/">
+    <link rel="alternate" hreflang="en" href="https://www.evalauncher.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://www.evalauncher.com/zh-CN/">
+    <link rel="alternate" hreflang="x-default" href="https://www.evalauncher.com/">
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon-eva.svg">
+    <link rel="alternate icon" type="image/png" href="./assets/logo.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="EvaLauncher home">
+        <img src="./assets/logo.png" alt="" class="brand-mark">
+        <span class="brand-copy">
+          <span class="brand-name">EvaLauncher</span>
+          <span class="brand-tagline">Android Launcher</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./">Home</a>
+        <a href="docs/">Docs</a>
+        <a href="blog/">Blog</a>
+        <a href="#discussion">Discussion</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#github">GitHub</a>
+        <a href="https://sites.google.com/view/evalauncher-privacy-policy/" target="_blank" rel="noreferrer">Privacy</a>
+      </nav>
+      <div class="language-switch" aria-label="Language switch">
+        <span>Language</span>
+        <div class="language-links">
+          <a href="./" aria-current="page">English</a>
+          <a href="zh-CN/">简体中文</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="home-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Official website</p>
+          <h1 id="home-title">EvaLauncher</h1>
+          <p class="tagline">A clean home for the EvaLauncher site</p>
+          <p class="lead">The site is now organized as a maintainable static website: localized copy, reusable templates, generated documentation pages, and a small blog pipeline.</p>
+          <div class="hero-points" aria-label="Website highlights">
+            <span>Static generation</span>
+            <span>Localized pages</span>
+            <span>Docs and blog structure</span>
+          </div>
+          <div class="actions" aria-label="Site entrances">
+            <a class="primary-action" href="docs/">Read the docs</a>
+            <a class="secondary-action" href="blog/">Open the blog</a>
+          </div>
+        </div>
+        <aside class="runtime-panel hero-runtime-panel" aria-label="Website structure">
+          <div class="panel-heading">
+            <span class="status-label">Architecture</span>
+            <strong>Source files generate publishable pages</strong>
+          </div>
+          <ol class="runtime-steps">
+            <li><b>Manifest</b><span>Registers locales, canonical URLs, docs, and assets.</span></li>
+            <li><b>Templates</b><span>Keeps HTML structure reusable across home, docs, and blog pages.</span></li>
+            <li><b>Output</b><span>Writes static pages to the root and website directories.</span></li>
+          </ol>
+          <p class="stage-note">Product-facing sections can be added through locale JSON and templates when the design is ready.</p>
+        </aside>
+      </section>
+
+      <section class="doc-grid" aria-labelledby="docs-title">
+        <div class="section-heading">
+          <p class="eyebrow">Docs</p>
+          <h2 id="docs-title">Architecture-first documentation</h2>
+        </div>
+        <div class="links-grid">
+          <a class="doc-link" href="docs/en/README.md"><span>Documentation Home</span><small>Reading order and maintenance rules for the official website.</small></a>
+          <a class="doc-link" href="docs/en/site-architecture.md"><span>Website Architecture</span><small>How templates, locale JSON, manifest data, and generated output fit together.</small></a>
+          <a class="doc-link" href="docs/en/privacy-and-permissions.md"><span>Privacy and Permissions</span><small>Where privacy policy content lives and how the website links to it.</small></a>
+        </div>
+      </section>
+
+      <section class="site-status" aria-labelledby="status-title">
+        <div class="section-heading">
+          <p class="eyebrow">Status</p>
+          <h2 id="status-title">Current site state</h2>
+        </div>
+        <div class="status-grid">
+          <article class="status-card"><span>Blank product surface</span><small>The public home page stays restrained while the product design is being reset.</small></article>
+          <article class="status-card"><span>Reusable content model</span><small>Future homepage sections can be added by extending locale data and templates.</small></article>
+          <article class="status-card"><span>Static hosting ready</span><small>Generated HTML, CSS, docs, blog pages, and assets can be hosted without runtime services.</small></article>
+        </div>
+      </section>
+
+      <section class="discussion-section" id="discussion" aria-labelledby="discussion-title">
+        <div class="section-heading">
+          <p class="eyebrow">Discussion</p>
+          <h2 id="discussion-title">Discuss EvaLauncher</h2>
+        </div>
+        <p class="section-copy">Use GitHub Discussions for product questions, website structure feedback, release notes, and implementation ideas.</p>
+        <div class="action-panel">
+          <div>
+            <strong>Shared discussion thread</strong>
+            <span>Keep public questions and design notes in one searchable place instead of scattering them across private messages.</span>
+          </div>
+          <a class="primary-action" href="https://github.com/Yetmos/EvaLauncher.com/discussions" target="_blank" rel="noreferrer">Open Discussions</a>
+        </div>
+      </section>
+
+      <section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
+        <div class="feedback-copy">
+          <p class="eyebrow">Feedback</p>
+          <h2 id="feedback-title">Feedback and suggestions</h2>
+          <p class="section-copy">Send website, documentation, product, or privacy-policy feedback by email. The form opens your local mail client and does not store data on this site.</p>
+          <p class="contact-line">
+            <span>Contact email</span>
+            <a href="mailto:iyetmos@gmail.com">iyetmos@gmail.com</a>
+          </p>
+        </div>
+        <form class="feedback-form" action="mailto:iyetmos@gmail.com" method="post" enctype="text/plain">
+          <div class="field-grid">
+            <label class="field">
+              <span>Feedback type</span>
+              <select name="category" required>
+                <option value="Product suggestion">Product suggestion</option>
+                <option value="Website issue">Website issue</option>
+                <option value="Documentation suggestion">Documentation suggestion</option>
+                <option value="Privacy question">Privacy question</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Contact</span>
+              <input name="contact" type="text" autocomplete="email" placeholder="Email or another contact method (optional)">
+            </label>
+          </div>
+          <label class="field">
+            <span>Subject</span>
+            <input name="subject" type="text" required placeholder="For example: add a release notes page">
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" required placeholder="Describe the suggestion, problem, or missing content."></textarea>
+          </label>
+          <button class="primary-action feedback-submit" type="submit">Send feedback email</button>
+          <p class="form-note">Submitting opens your local email client.</p>
+        </form>
+      </section>
+
+      <section class="github-section" id="github" aria-labelledby="github-title">
+        <div class="section-heading">
+          <p class="eyebrow">GitHub</p>
+          <h2 id="github-title">Project links</h2>
+        </div>
+        <p class="section-copy">The website source, issue tracking, and public discussions live on GitHub.</p>
+        <div class="github-grid">
+          <article class="github-card">
+            <span>Repository</span>
+            <small>Open the EvaLauncher.com source repository.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com" target="_blank" rel="noreferrer">Open repo</a>
+          </article>
+          <article class="github-card">
+            <span>Issues</span>
+            <small>Report website problems or track public fixes.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com/issues" target="_blank" rel="noreferrer">Open issues</a>
+          </article>
+          <article class="github-card">
+            <span>Discussions</span>
+            <small>Ask questions and leave longer design feedback.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com/discussions" target="_blank" rel="noreferrer">Open discussions</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Author: <a href="https://github.com/Yetmos">Yetmos</a></span>
+      <a href="https://github.com/Yetmos/EvaLauncher.com" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://sites.google.com/view/evalauncher-privacy-policy/" target="_blank" rel="noreferrer">Privacy policy</a>
+    </footer>
+  </body>
+</html>

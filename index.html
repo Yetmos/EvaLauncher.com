@@ -1,229 +1,191 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta
-    id="meta-description"
-    name="description"
-    content="EvaLauncher is a character-first Android launcher with a floating action hub, searchable app drawer, and privacy-aware settings."
-  >
-  <title id="page-title">EvaLauncher | Character-First Android Launcher</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon-eva.svg">
-  <link rel="alternate icon" type="image/png" href="./assets/logo.png">
-  <link rel="stylesheet" href="./styles.css">
-</head>
-<body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="brand" href="#hero" aria-label="EvaLauncher home" data-i18n-attrs="aria-label:brand.ariaLabel">
-        <img src="./assets/logo.png" alt="EvaLauncher logo" class="brand__mark">
-        <span class="brand__text">EvaLauncher</span>
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EvaLauncher | Official Website</title>
+    <meta name="description" content="EvaLauncher official website architecture, documentation, and release notes.">
+    <meta name="author" content="Yetmos">
+    <meta property="og:title" content="EvaLauncher | Official Website">
+    <meta property="og:description" content="EvaLauncher official website architecture, documentation, and release notes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.evalauncher.com/">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://www.evalauncher.com/">
+    <link rel="alternate" hreflang="en" href="https://www.evalauncher.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://www.evalauncher.com/zh-CN/">
+    <link rel="alternate" hreflang="x-default" href="https://www.evalauncher.com/">
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon-eva.svg">
+    <link rel="alternate icon" type="image/png" href="./assets/logo.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="EvaLauncher home">
+        <img src="./assets/logo.png" alt="" class="brand-mark">
+        <span class="brand-copy">
+          <span class="brand-name">EvaLauncher</span>
+          <span class="brand-tagline">Android Launcher</span>
+        </span>
       </a>
-      <div class="toolbar-actions">
-        <nav class="topnav" aria-label="Primary" data-i18n-attrs="aria-label:nav.ariaLabel">
-          <a href="#features" data-i18n="nav.features">Features</a>
-          <a href="#gallery" data-i18n="nav.gallery">Screens</a>
-          <a href="#details" data-i18n="nav.details">Details</a>
-          <a
-            href="https://sites.google.com/view/evalauncher-privacy-policy/"
-            target="_blank"
-            rel="noreferrer"
-            data-i18n="nav.privacy"
-          >Privacy</a>
-        </nav>
-        <label class="locale-picker" for="locale-select">
-          <span class="locale-picker__label" data-i18n="language.label">Language</span>
-          <select id="locale-select" class="locale-picker__select" aria-label="Language selector"></select>
-        </label>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./">Home</a>
+        <a href="docs/">Docs</a>
+        <a href="blog/">Blog</a>
+        <a href="#discussion">Discussion</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#github">GitHub</a>
+        <a href="https://sites.google.com/view/evalauncher-privacy-policy/" target="_blank" rel="noreferrer">Privacy</a>
+      </nav>
+      <div class="language-switch" aria-label="Language switch">
+        <span>Language</span>
+        <div class="language-links">
+          <a href="./" aria-current="page">English</a>
+          <a href="zh-CN/">简体中文</a>
+        </div>
       </div>
     </header>
 
     <main>
-      <section class="hero section" id="hero">
-        <div class="hero__copy reveal">
-          <p class="eyebrow" data-i18n="hero.eyebrow">English Official Site</p>
-          <h1 data-i18n="hero.title">Turn your Android home screen into a living launcher.</h1>
-          <p class="hero__lede" data-i18n="hero.lede">
-            EvaLauncher blends a Live2D companion, a floating quick-action hub,
-            and an organized app drawer into one focused Android experience.
-          </p>
-          <div class="hero__actions">
-            <a
-              class="button button--store"
-              href="https://play.google.com/store/apps/details?id=com.evalauncher"
-              target="_blank"
-              rel="noreferrer"
-              data-i18n="hero.ctaStore"
-            >Get it on Google Play</a>
-            <a class="button button--ghost" href="#gallery" data-i18n="hero.ctaPrimary">See the interface</a>
-            <a class="button button--ghost" href="#features" data-i18n="hero.ctaSecondary">Explore features</a>
+      <section class="intro" aria-labelledby="home-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Official website</p>
+          <h1 id="home-title">EvaLauncher</h1>
+          <p class="tagline">A clean home for the EvaLauncher site</p>
+          <p class="lead">The site is now organized as a maintainable static website: localized copy, reusable templates, generated documentation pages, and a small blog pipeline.</p>
+          <div class="hero-points" aria-label="Website highlights">
+            <span>Static generation</span>
+            <span>Localized pages</span>
+            <span>Docs and blog structure</span>
           </div>
-          <ul class="hero__stats" aria-label="Key highlights" data-i18n-attrs="aria-label:hero.statsLabel">
-            <li>
-              <strong data-i18n="hero.stats.live2d.title">Live2D</strong>
-              <span data-i18n="hero.stats.live2d.body">Animated character home</span>
-            </li>
-            <li>
-              <strong data-i18n="hero.stats.hub.title">Floating Hub</strong>
-              <span data-i18n="hero.stats.hub.body">One-tap actions and drawer access</span>
-            </li>
-            <li>
-              <strong data-i18n="hero.stats.drawer.title">Drawer Tools</strong>
-              <span data-i18n="hero.stats.drawer.body">Search, history, and folder organization</span>
-            </li>
-          </ul>
+          <div class="actions" aria-label="Site entrances">
+            <a class="primary-action" href="docs/">Read the docs</a>
+            <a class="secondary-action" href="blog/">Open the blog</a>
+          </div>
         </div>
+        <aside class="runtime-panel hero-runtime-panel" aria-label="Website structure">
+          <div class="panel-heading">
+            <span class="status-label">Architecture</span>
+            <strong>Source files generate publishable pages</strong>
+          </div>
+          <ol class="runtime-steps">
+            <li><b>Manifest</b><span>Registers locales, canonical URLs, docs, and assets.</span></li>
+            <li><b>Templates</b><span>Keeps HTML structure reusable across home, docs, and blog pages.</span></li>
+            <li><b>Output</b><span>Writes static pages to the root and website directories.</span></li>
+          </ol>
+          <p class="stage-note">Product-facing sections can be added through locale JSON and templates when the design is ready.</p>
+        </aside>
+      </section>
 
-        <div class="hero__visual reveal reveal--delay">
-          <div class="hero-card hero-card--main">
-            <span class="hero-card__label" data-i18n="hero.visualLabel">Captured from emulator</span>
-            <img
-              src="./assets/screenshots/evalauncher_emulator_home_debug.png"
-              alt="EvaLauncher home screen with Live2D companion and floating launcher button"
-              data-i18n-attrs="alt:hero.visualAltMain"
-            >
-          </div>
-          <div class="hero-card hero-card--accent">
-            <img
-              src="./assets/screenshots/evalauncher_emulator_fabmenu.png"
-              alt="EvaLauncher floating menu opened on the home screen"
-              data-i18n-attrs="alt:hero.visualAltAccent"
-            >
-          </div>
+      <section class="doc-grid" aria-labelledby="docs-title">
+        <div class="section-heading">
+          <p class="eyebrow">Docs</p>
+          <h2 id="docs-title">Architecture-first documentation</h2>
+        </div>
+        <div class="links-grid">
+          <a class="doc-link" href="docs/en/README.md"><span>Documentation Home</span><small>Reading order and maintenance rules for the official website.</small></a>
+          <a class="doc-link" href="docs/en/site-architecture.md"><span>Website Architecture</span><small>How templates, locale JSON, manifest data, and generated output fit together.</small></a>
+          <a class="doc-link" href="docs/en/privacy-and-permissions.md"><span>Privacy and Permissions</span><small>Where privacy policy content lives and how the website links to it.</small></a>
         </div>
       </section>
 
-      <section class="section feature-strip" id="features">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="features.eyebrow">What makes it different</p>
-          <h2 data-i18n="features.title">Built around presence, speed, and control.</h2>
+      <section class="site-status" aria-labelledby="status-title">
+        <div class="section-heading">
+          <p class="eyebrow">Status</p>
+          <h2 id="status-title">Current site state</h2>
         </div>
-
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <span class="feature-card__index">01</span>
-            <h3 data-i18n="features.cards.home.title">Character-first home</h3>
-            <p data-i18n="features.cards.home.body">
-              The launcher opens on a stage-like home screen anchored by a Live2D companion,
-              giving the interface more personality than a standard icon wall.
-            </p>
-          </article>
-
-          <article class="feature-card reveal reveal--delay">
-            <span class="feature-card__index">02</span>
-            <h3 data-i18n="features.cards.hub.title">Floating action hub</h3>
-            <p data-i18n="features.cards.hub.body">
-              A movable action button expands into quick shortcuts for settings,
-              phone, messaging, browser, camera, and the app drawer.
-            </p>
-          </article>
-
-          <article class="feature-card reveal reveal--delay-2">
-            <span class="feature-card__index">03</span>
-            <h3 data-i18n="features.cards.drawer.title">Structured app drawer</h3>
-            <p data-i18n="features.cards.drawer.body">
-              The drawer supports recent history, search, and folder creation so large
-              app collections stay easy to navigate.
-            </p>
-          </article>
-
-          <article class="feature-card reveal">
-            <span class="feature-card__index">04</span>
-            <h3 data-i18n="features.cards.settings.title">Settings with clean boundaries</h3>
-            <p data-i18n="features.cards.settings.body">
-              Floating-mode controls, language access, app settings, and the privacy policy
-              are grouped into a dedicated settings flow.
-            </p>
-          </article>
+        <div class="status-grid">
+          <article class="status-card"><span>Blank product surface</span><small>The public home page stays restrained while the product design is being reset.</small></article>
+          <article class="status-card"><span>Reusable content model</span><small>Future homepage sections can be added by extending locale data and templates.</small></article>
+          <article class="status-card"><span>Static hosting ready</span><small>Generated HTML, CSS, docs, blog pages, and assets can be hosted without runtime services.</small></article>
         </div>
       </section>
 
-      <section class="section gallery" id="gallery">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="gallery.eyebrow">Screens captured from a running emulator</p>
-          <h2 data-i18n="gallery.title">Three surfaces, one launcher flow.</h2>
+      <section class="discussion-section" id="discussion" aria-labelledby="discussion-title">
+        <div class="section-heading">
+          <p class="eyebrow">Discussion</p>
+          <h2 id="discussion-title">Discuss EvaLauncher</h2>
         </div>
-
-        <div class="gallery-grid">
-          <figure class="screen-card reveal">
-            <img
-              src="./assets/screenshots/evalauncher_emulator_home_debug.png"
-              alt="EvaLauncher emulator screenshot showing the Live2D home screen"
-              data-i18n-attrs="alt:gallery.cards.home.alt"
-            >
-            <figcaption>
-              <strong data-i18n="gallery.cards.home.title">Home</strong>
-              <span data-i18n="gallery.cards.home.body">Live2D companion with a clean floating launcher entry.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card reveal reveal--delay">
-            <img
-              src="./assets/screenshots/evalauncher_emulator_fabmenu.png"
-              alt="EvaLauncher emulator screenshot showing the expanded floating quick action menu"
-              data-i18n-attrs="alt:gallery.cards.actions.alt"
-            >
-            <figcaption>
-              <strong data-i18n="gallery.cards.actions.title">Quick Actions</strong>
-              <span data-i18n="gallery.cards.actions.body">Open core actions from a radial menu without leaving the home screen.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card reveal reveal--delay-2">
-            <img
-              src="./assets/screenshots/evalauncher_emulator_settings.png"
-              alt="EvaLauncher emulator screenshot showing the settings page"
-              data-i18n-attrs="alt:gallery.cards.settings.alt"
-            >
-            <figcaption>
-              <strong data-i18n="gallery.cards.settings.title">Settings</strong>
-              <span data-i18n="gallery.cards.settings.body">Manage floating behavior, language, app settings, and privacy access.</span>
-            </figcaption>
-          </figure>
+        <p class="section-copy">Use GitHub Discussions for product questions, website structure feedback, release notes, and implementation ideas.</p>
+        <div class="action-panel">
+          <div>
+            <strong>Shared discussion thread</strong>
+            <span>Keep public questions and design notes in one searchable place instead of scattering them across private messages.</span>
+          </div>
+          <a class="primary-action" href="https://github.com/Yetmos/EvaLauncher.com/discussions" target="_blank" rel="noreferrer">Open Discussions</a>
         </div>
       </section>
 
-      <section class="section details" id="details">
-        <div class="details__panel reveal">
-          <p class="eyebrow" data-i18n="details.eyebrow">Product summary</p>
-          <h2 data-i18n="details.title">EvaLauncher is for Android users who want more than a utility shell.</h2>
-          <p data-i18n="details.body">
-            It combines a visual mascot layer with a launcher workflow that stays practical:
-            quick entry points, searchable content, folder organization, and a settings surface
-            that exposes permission-sensitive behavior instead of hiding it.
+      <section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
+        <div class="feedback-copy">
+          <p class="eyebrow">Feedback</p>
+          <h2 id="feedback-title">Feedback and suggestions</h2>
+          <p class="section-copy">Send website, documentation, product, or privacy-policy feedback by email. The form opens your local mail client and does not store data on this site.</p>
+          <p class="contact-line">
+            <span>Contact email</span>
+            <a href="mailto:iyetmos@gmail.com">iyetmos@gmail.com</a>
           </p>
         </div>
+        <form class="feedback-form" action="mailto:iyetmos@gmail.com" method="post" enctype="text/plain">
+          <div class="field-grid">
+            <label class="field">
+              <span>Feedback type</span>
+              <select name="category" required>
+                <option value="Product suggestion">Product suggestion</option>
+                <option value="Website issue">Website issue</option>
+                <option value="Documentation suggestion">Documentation suggestion</option>
+                <option value="Privacy question">Privacy question</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Contact</span>
+              <input name="contact" type="text" autocomplete="email" placeholder="Email or another contact method (optional)">
+            </label>
+          </div>
+          <label class="field">
+            <span>Subject</span>
+            <input name="subject" type="text" required placeholder="For example: add a release notes page">
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" required placeholder="Describe the suggestion, problem, or missing content."></textarea>
+          </label>
+          <button class="primary-action feedback-submit" type="submit">Send feedback email</button>
+          <p class="form-note">Submitting opens your local email client.</p>
+        </form>
+      </section>
 
-        <div class="details__list reveal reveal--delay">
-          <div class="detail-item">
-            <h3 data-i18n="details.items.interaction.title">Interaction model</h3>
-            <p data-i18n="details.items.interaction.body">Live2D home, floating actions, bottom-sheet drawer, and configurable overlay mode.</p>
-          </div>
-          <div class="detail-item">
-            <h3 data-i18n="details.items.utilities.title">Core utilities</h3>
-            <p data-i18n="details.items.utilities.body">Search, launch history, folders, system shortcuts, language access, and privacy handoff.</p>
-          </div>
-          <div class="detail-item">
-            <h3 data-i18n="details.items.design.title">Design direction</h3>
-            <p data-i18n="details.items.design.body">Soft contrast, high legibility, motion-first presence, and a distinct character silhouette.</p>
-          </div>
-          <div class="detail-item">
-            <h3 data-i18n="details.items.privacy.title">Privacy policy</h3>
-            <p data-i18n="details.items.privacy.body">Read the full privacy policy for permissions, data handling, and policy updates on the official hosted page.</p>
-            <a
-              class="button button--ghost"
-              href="https://sites.google.com/view/evalauncher-privacy-policy/"
-              target="_blank"
-              rel="noreferrer"
-              data-i18n="details.items.privacy.cta"
-            >Open privacy policy</a>
-          </div>
+      <section class="github-section" id="github" aria-labelledby="github-title">
+        <div class="section-heading">
+          <p class="eyebrow">GitHub</p>
+          <h2 id="github-title">Project links</h2>
+        </div>
+        <p class="section-copy">The website source, issue tracking, and public discussions live on GitHub.</p>
+        <div class="github-grid">
+          <article class="github-card">
+            <span>Repository</span>
+            <small>Open the EvaLauncher.com source repository.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com" target="_blank" rel="noreferrer">Open repo</a>
+          </article>
+          <article class="github-card">
+            <span>Issues</span>
+            <small>Report website problems or track public fixes.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com/issues" target="_blank" rel="noreferrer">Open issues</a>
+          </article>
+          <article class="github-card">
+            <span>Discussions</span>
+            <small>Ask questions and leave longer design feedback.</small>
+            <a class="secondary-action" href="https://github.com/Yetmos/EvaLauncher.com/discussions" target="_blank" rel="noreferrer">Open discussions</a>
+          </article>
         </div>
       </section>
     </main>
-  </div>
 
-  <script src="./script.js"></script>
-</body>
+    <footer class="site-footer">
+      <span>Author: <a href="https://github.com/Yetmos">Yetmos</a></span>
+      <a href="https://github.com/Yetmos/EvaLauncher.com" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://sites.google.com/view/evalauncher-privacy-policy/" target="_blank" rel="noreferrer">Privacy policy</a>
+    </footer>
+  </body>
 </html>
